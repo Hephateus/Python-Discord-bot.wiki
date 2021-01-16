@@ -2,4 +2,4 @@
 In this wiki, I will try to help you to make your first discord bot with python! To start coding you will need to download python and make it to PATH
 after that download any text editor (Example: Pycharm, Visual Studio Code, And etc) and dont forget to make an aplication and turn it to a bot in https://discord.com/developers/applications after that download the bot.py that i created. If you already did all of that then you can edit the file
 
-First thing that you wan to edit is 
+First thing that you want to edit is in line 4 which is about your bot prefix. You can make everything to be a prefix ( I recommend that you use symbols to be the prefix) (Also for an example: !, > , <, ., and etc). If you did that then you need to put your bot token in order to run the bot from https://discord.com/developers/applications and put it in line 19.
